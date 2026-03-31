@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo 网页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="title">Todo 清单</h1>
+
+      <form id="todo-form" class="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="输入待办内容，然后按回车添加"
+          maxlength="120"
+          required
+          autocomplete="off"
+        />
+        <button id="todo-add" type="submit">添加</button>
+      </form>
+
+      <div class="toolbar">
+        <button id="clear-completed" type="button" disabled>清除已完成</button>
+      </div>
+
+      <ul id="todo-list" class="todo-list" aria-label="待办列表"></ul>
+
+      <p class="hint">
+        提示：支持勾选完成、删除；刷新页面后仍会保留（本地保存）。
+      </p>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
